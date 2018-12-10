@@ -1,7 +1,5 @@
 List<Integer> coolItemIds = new List<Integer>();
-
 for(Item item : getItems())
-	
 {
 	
     if(item.isCool())
