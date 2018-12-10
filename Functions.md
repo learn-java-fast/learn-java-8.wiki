@@ -1,3 +1,8 @@
+The JavaDoc for this listing can be found here:
+
+https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html
+
+
 BiConsumer<T,U>	
 
 BiFunction<T,U,R>	
