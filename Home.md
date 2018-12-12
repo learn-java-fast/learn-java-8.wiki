@@ -20,7 +20,10 @@ If you can get to this git repo from within your VM, you can actually build the 
 
 https://github.com/learn-devops-fast/rock-paper-scissors/wiki/Fun-with-Tomcat
 
+## Some interesting links:
 
+[Does reading XML and writing JSON make me a bad person?](https://www.theserverside.com/opinion/Does-writing-JSON-while-reading-XML-make-me-a-bad-person)
 
+[An old article on classloaders](https://www.theserverside.com/tutorial/Classloaders-Demystified-Understanding-How-Java-Classes-Get-Loaded-in-Web-Applications)
 
-
+[Why Java applications don't scale linearly](https://www.theserverside.com/feature/Why-Java-Applications-Fail-to-Scale-Linearly)
