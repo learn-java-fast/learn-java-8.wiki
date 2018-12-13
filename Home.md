@@ -1,5 +1,11 @@
 Welcome back to the third day of Advanced Java.
 
+What's new in the world of performance management? Sadly, nothing... Here's an interview with Jevgeni Kabanov:
+
+https://www.theserverside.com/tip/Are-production-performance-problems-plaguing-your-work
+
+
+
 # Fun with Streams
 
 Let's look at Streams. We will discuss this code snippet together:
