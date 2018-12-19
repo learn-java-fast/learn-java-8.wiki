@@ -1,6 +1,11 @@
-CNCF landscape at CNCF.io
+Here's some microservices code that you might find interesting. Actually, it's remarkably not interesting:
 
-https://camo.githubusercontent.com/6249026af22b4621704a465753f59b0cfb624f43/68747470733a2f2f6c616e6473636170652e636e63662e696f2f696d616765732f6c616e6473636170652e706e67
+https://github.com/learn-devops-fast/spock-lizard-docker
+
+If you can get to this git repo from within your VM, you can actually build the application and create an executable JAR file. Here are the instructions:
+
+https://github.com/learn-devops-fast/rock-paper-scissors/wiki/Fun-with-Tomcat
+
 
 
 Here is a class with a variety of examples from the slides we looked at this morning:
